@@ -12,6 +12,6 @@ J1, J2, J3 and J4 are four ultrasonic sensors HC-SR04. J5~J9 is used to connect 
 ![](https://github.com/GuangyaoLI/DJmixer/blob/master/hardware/gpio.png)
 
 ## Component list
-1. [TE Connectivity CRG0805 Series SMD Fixed Resistors](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/2230427/)
+1. [TE Connectivity CRG0805 Series SMD Fixed Resistors 1kΩ](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/2230427/)
 2. [2kΩ 0805 Thick Film Surface Mount Fixed Resistor](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/9013686/)
 3. [Molex 2.54mm 2 Way 1 Row Vertical Through Hole Male Pin Connector](https://uk.rs-online.com/web/p/pcb-pin-socket-strips/8967620/)
