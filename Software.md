@@ -62,3 +62,5 @@ The project is dedicated to getting our products out of the bulky displays, keyb
 Write script path：  
 `/home/pi/DJmixer/clientStart.sh start`
 
+## UML
+![](https://github.com/GuangyaoLI/DJmixer/blob/master/UML.PNG)
